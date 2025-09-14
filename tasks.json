@@ -1,0 +1,37 @@
+[
+  {
+    "type": "rec",
+    "Start": "2025-09-14T06:00:00",
+    "RuleName": "Daily",
+    "TargetCount": null,
+    "CompletedCount": 3,
+    "Id": 3,
+    "Title": "say good morning to my gf every day",
+    "Notes": null,
+    "CreatedAt": "2025-09-14T00:33:40.3578042-06:00",
+    "IsDone": false
+  },
+  {
+    "type": "one",
+    "Due": {
+      "Value": "2025-09-14T20:00:00"
+    },
+    "Id": 6,
+    "Title": "say hello world",
+    "Notes": null,
+    "CreatedAt": "2025-09-14T00:53:08.7147725-06:00",
+    "IsDone": true
+  },
+  {
+    "type": "rec",
+    "Start": "2025-09-14T20:00:00",
+    "RuleName": "Daily",
+    "TargetCount": 2,
+    "CompletedCount": 2,
+    "Id": 7,
+    "Title": "say hello world",
+    "Notes": null,
+    "CreatedAt": "2025-09-14T00:54:42.3572892-06:00",
+    "IsDone": true
+  }
+]

@@ -1,0 +1,14 @@
+C:\Users\HM2253022\OneDrive\Desktop\Task_Scheduler_and_Reminder\obj\Debug\net9.0\Task_Scheduler_and_Reminder.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HM2253022\OneDrive\Desktop\Task_Scheduler_and_Reminder\obj\Debug\net9.0\Task_Scheduler_and_Reminder.AssemblyInfoInputs.cache
+C:\Users\HM2253022\OneDrive\Desktop\Task_Scheduler_and_Reminder\obj\Debug\net9.0\Task_Scheduler_and_Reminder.AssemblyInfo.cs
+C:\Users\HM2253022\OneDrive\Desktop\Task_Scheduler_and_Reminder\obj\Debug\net9.0\Task_Scheduler_and_Reminder.csproj.CoreCompileInputs.cache
+C:\Users\HM2253022\OneDrive\Desktop\Task_Scheduler_and_Reminder\bin\Debug\net9.0\Task_Scheduler_and_Reminder.exe
+C:\Users\HM2253022\OneDrive\Desktop\Task_Scheduler_and_Reminder\bin\Debug\net9.0\Task_Scheduler_and_Reminder.deps.json
+C:\Users\HM2253022\OneDrive\Desktop\Task_Scheduler_and_Reminder\bin\Debug\net9.0\Task_Scheduler_and_Reminder.runtimeconfig.json
+C:\Users\HM2253022\OneDrive\Desktop\Task_Scheduler_and_Reminder\bin\Debug\net9.0\Task_Scheduler_and_Reminder.dll
+C:\Users\HM2253022\OneDrive\Desktop\Task_Scheduler_and_Reminder\bin\Debug\net9.0\Task_Scheduler_and_Reminder.pdb
+C:\Users\HM2253022\OneDrive\Desktop\Task_Scheduler_and_Reminder\obj\Debug\net9.0\Task_Scheduler_and_Reminder.dll
+C:\Users\HM2253022\OneDrive\Desktop\Task_Scheduler_and_Reminder\obj\Debug\net9.0\refint\Task_Scheduler_and_Reminder.dll
+C:\Users\HM2253022\OneDrive\Desktop\Task_Scheduler_and_Reminder\obj\Debug\net9.0\Task_Scheduler_and_Reminder.pdb
+C:\Users\HM2253022\OneDrive\Desktop\Task_Scheduler_and_Reminder\obj\Debug\net9.0\Task_Scheduler_and_Reminder.genruntimeconfig.cache
+C:\Users\HM2253022\OneDrive\Desktop\Task_Scheduler_and_Reminder\obj\Debug\net9.0\ref\Task_Scheduler_and_Reminder.dll
